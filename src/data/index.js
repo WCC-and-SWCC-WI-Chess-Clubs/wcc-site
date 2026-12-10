@@ -98,7 +98,7 @@ export const SCHEDULE_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-
 
 export const TOURNAMENTS = {
   '2026': [
-    { name: 'Turkey Quad / Ladder', url: 'https://ratings.uschess.org/event/202611250273' },
+    { name: 'Turkey Quad', url: 'https://ratings.uschess.org/event/202611250273' },
     { name: 'Fall Swiss', url: 'https://ratings.uschess.org/event/202611180343' },
     { name: 'Early Fall Swiss', url: 'https://ratings.uschess.org/event/202609300343' },
     { name: 'Dog Days Of Summer Swiss', url: 'https://ratings.uschess.org/event/202609090083' },
